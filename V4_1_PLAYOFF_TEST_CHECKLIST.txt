@@ -1,0 +1,18 @@
+HOT DOG SHOP BAR OLYMPICS V4.1 — FIXED PLAYOFF TEST
+
+1. Create at least 4 pools and assign teams.
+2. Generate / complete enough round-robin results to create rankings.
+3. In Setup select an 8-team playoff and Fixed Pool Qualifiers.
+4. Open Playoffs. Configure: 
+   Match 1: Pool A #1 vs Pool D #2
+   Match 2: Pool B #1 vs Pool C #2
+   Match 3: Pool C #1 vs Pool B #2
+   Match 4: Pool D #1 vs Pool A #2
+5. Lock the bracket structure. Verify qualifier dropdowns are disabled.
+6. Click Generate / Populate Bracket. Verify the correct teams occupy each source slot.
+7. Verify source labels remain visible above each team.
+8. Select winners through Quarterfinals, Semifinals and Final.
+9. Verify winners advance to the correct fixed path.
+10. Unlock and test a changed qualifier mapping.
+11. Test Auto Seeded mode to ensure existing behavior remains available.
+12. Test Manual Team Placement mode.

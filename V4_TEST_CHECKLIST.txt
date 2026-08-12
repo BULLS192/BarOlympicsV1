@@ -1,0 +1,37 @@
+HOT DOG SHOP BAR OLYMPICS V4 — TEST CHECKLIST
+
+1. REGISTRATION CONTACTS
+- Add a team with 2 player names, 2 emails, and 2 mobile numbers.
+- Click Edit Contacts and toggle SMS/Email per player.
+- Refresh and confirm contacts persist.
+
+2. LOCAL NOTIFICATION SIMULATION
+- Keep Live Cloud disabled.
+- Step 10 > Send Test Notification.
+- Confirm a simulated delivery-log row appears.
+
+3. UP NEXT TRIGGER
+- Build pools and round robin.
+- Step 4 > Assign Recommended.
+- Confirm Up Next notifications appear for both teams.
+
+4. REPORT NOW TRIGGER
+- Step 5 > Call Assigned Matches.
+- Confirm Report Now notifications appear.
+
+5. SCHEDULE CHANGE TRIGGER
+- Manually assign an unassigned game task.
+- Confirm Schedule Changed notifications appear.
+
+6. LIVE CLOUD
+- Run supabase_setup.sql.
+- Configure cloud_config.js and Live Cloud credentials.
+- Deploy send-assignment-notification Edge Function.
+- Add Twilio and/or Resend secrets.
+- Send a Step 10 test notification to a real opted-in contact.
+
+7. EXISTING V3 FEATURES
+- Test separate game rows in Steps 4/5 and TV mode.
+- Test QR result entry + organizer approval.
+- Test standings and playoffs.
+- Test unlimited Main Payout rows and reconciliation.
